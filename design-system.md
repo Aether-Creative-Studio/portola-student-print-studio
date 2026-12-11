@@ -1,6 +1,6 @@
-# Portola Design Guide | Student Print Studio
+# Design Guide | Student Print Studio
 
-> Colors, fonts, and artwork notes for Portola Business Club, with instructions for editing and publishing the website.
+> Colors, fonts, and artwork notes for the Portola Business Club example project, with instructions for editing and publishing Student Print Studio.
 
 Website: https://aether-creative-studio.github.io/portola-student-print-studio/design-system.html
 

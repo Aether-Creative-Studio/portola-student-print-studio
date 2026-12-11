@@ -1,6 +1,6 @@
-# Portola Student Print Studio
+# Student Print Studio
 
-A classroom resource for Portola Middle School Business Club. Students can plan a print project, read a banner example, and download club artwork and optional AI instructions.
+An independent print-project resource for students. Plan shirts, totes, stickers, and banners, then create instructions for an AI tool. The Portola Business Club materials are a worked example.
 
 ![Portola Business Club table-front banner with matching tote bags, crest stickers, and packaged merchandise at an outdoor school table.](assets/table-front-with-products.jpg)
 

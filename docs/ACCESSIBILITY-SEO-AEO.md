@@ -1,4 +1,4 @@
-# Portola Student Print Studio: website checks
+# Student Print Studio: website checks
 
 Reviewed December 10-11, 2026. Scope: the project planner and design guide.
 

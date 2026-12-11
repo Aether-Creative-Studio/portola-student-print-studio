@@ -1,6 +1,6 @@
-# Portola Student Print Studio
+# Student Print Studio
 
-> A classroom resource for Portola Middle School Business Club. Students plan shirts, totes, stickers, and banners, download the club artwork, and create a project prompt to use with an AI tool of their choice.
+> An independent print-project planner and classroom resource. Students plan shirts, totes, stickers, and banners and create a prompt for an AI tool of their choice. Portola Business Club is the worked example.
 
 Base URL: https://aether-creative-studio.github.io/portola-student-print-studio/
 

@@ -1,7 +1,9 @@
-PORTOLA STUDENT PRINT STUDIO — BRIEF FOR ANY AGENT
+STUDENT PRINT STUDIO — BRIEF FOR ANY AGENT
 
 Use plain language for middle-school students. Keep the pages focused on
 help with print projects and free of agency branding or promotional copy.
+Use Student Print Studio as the product name and footer on every page.
+Portola Business Club is the worked example. Describe the site as independent.
 
 This folder is a buildless static website: HTML, CSS, JavaScript, local artwork,
 and downloads. No framework, package install, API, or backend is required.

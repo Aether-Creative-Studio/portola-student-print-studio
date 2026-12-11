@@ -1,5 +1,5 @@
 STUDENT PRINT STUDIO — PREVIEW, EDIT, AND PUBLISH
-Portola Middle School Business Club | December 10, 2026
+Independent learning resource | December 11, 2026
 
 PREVIEW
 Open index.html for a quick look. For full browser behavior, open a terminal

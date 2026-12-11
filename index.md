@@ -1,6 +1,8 @@
-# Student Print Studio | Portola Business Club
+# Student Print Studio | Print Project Planner
 
 > Plan a school print project and write a prompt for an AI tool of your choice.
+
+Student Print Studio is an independent learning resource. Portola Business Club is the worked example.
 
 Website: https://aether-creative-studio.github.io/portola-student-print-studio/
 

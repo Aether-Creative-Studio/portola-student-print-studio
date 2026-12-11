@@ -3,6 +3,7 @@
 Read `README.md`, `docs/AGENT-PROJECT-BRIEF.txt`, and `portola-tokens.json` before making changes.
 
 - Write for middle-school students in plain, neutral language. Keep agency branding and promotional links off the site.
+- Use Student Print Studio as the product name and footer on every page. Portola Business Club is the worked example; describe the site as independent.
 - This is a buildless static site. Preserve its simple HTML/CSS/JavaScript structure unless the requested change requires otherwise.
 - Keep CSS and JSON tokens aligned. Preserve the approved crest and outlined lettering in `assets/`.
 - Keep form labels, keyboard focus, responsive layout, prompt generation, copy/save, and example prefill working.
