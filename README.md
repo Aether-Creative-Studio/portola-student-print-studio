@@ -2,6 +2,8 @@
 
 A student print studio for Portola Business Club, with a project prompt builder, banner and merchandise examples, design guidelines, and a reusable AI agent skill. A classroom resource by Aether Creative Studio, built around the students’ approved artwork.
 
+**Live website:** [https://john-l-hansen.github.io/portola-student-print-studio/](https://john-l-hansen.github.io/portola-student-print-studio/)
+
 ## Preview
 
 This is a static HTML, CSS, and JavaScript website. No build step or package installation is required.

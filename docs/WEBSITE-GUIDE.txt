@@ -50,6 +50,9 @@ Keep the previous deployment/source revision for rollback. Use the host's
 custom-domain setup only after the site URL works.
 
 STATUS
-The packaged site is local and has not been published. No hosted URL is claimed.
+The site is published at:
+https://john-l-hansen.github.io/portola-student-print-studio/
+GitHub Pages deploys the main branch from the repository root. Future pushes
+to main update the site. Verify the live pages and downloads after deployment.
 These instructions were checked against official host documentation on
 December 10, 2026. Hosting interfaces can change.
