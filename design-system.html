@@ -1,16 +1,73 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Portola Design Guide | Student Print Studio</title><meta name="description" content="Portola Business Club colors, typography, artwork guidance, and instructions for previewing, publishing, and editing Student Print Studio with any agent."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;1,600&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="portola-tokens.css"><link rel="stylesheet" href="styles.css"></head><body><a class="skip-link" href="#main">Skip to content</a><header class="site-header shell"><a class="wordmark" href="index.html">Portola<span>BUSINESS CLUB · STUDENT PRINT STUDIO</span></a><nav aria-label="Main navigation"><a class="design-nav" href="#use">Use the system</a><a class="design-nav" href="#website">Website guide</a><a class="small-button" href="index.html#project">Start a project</a></nav></header><main id="main" class="shell">
-<section class="guide-hero"><p class="eyebrow">Portola Business Club · Design system v1.0</p><h1>Keep it recognizably Portola.</h1><p>A small set of colors, supporting type, and artwork rules for student projects. Built around the students’ approved royal-blue and gold identity.</p><div class="guide-downloads"><a class="button primary" href="downloads/portola-design-system.zip" download>Download the design system</a><a class="button secondary" href="downloads/portola-design-guide.pdf" download>Read the short PDF guide</a></div></section>
-<section class="guide-section" id="colors"><h2>Color, with a purpose.</h2><div class="swatches"><div class="swatch"><div class="swatch-color" style="--swatch:#0D47D9"></div><p><strong>Royal</strong><code>#0D47D9</code></p></div><div class="swatch"><div class="swatch-color" style="--swatch:#F2B83C"></div><p><strong>Gold</strong><code>#F2B83C</code></p></div><div class="swatch"><div class="swatch-color" style="--swatch:#0B2559"></div><p><strong>Navy</strong><code>#0B2559</code></p></div><div class="swatch"><div class="swatch-color" style="--swatch:#FFFFFF"></div><p><strong>White</strong><code>#FFFFFF</code></p></div><div class="swatch"><div class="swatch-color" style="--swatch:#F3F6FC"></div><p><strong>Canvas</strong><code>#F3F6FC</code></p></div><div class="swatch"><div class="swatch-color" style="--swatch:#4B5A73"></div><p><strong>Muted</strong><code>#4B5A73</code></p></div><div class="swatch"><div class="swatch-color" style="--swatch:#CAD5EA"></div><p><strong>Line</strong><code>#CAD5EA</code></p></div></div><div class="guide-grid"><div><h3>Lead with royal blue.</h3><p>Use royal for brand surfaces and primary actions, gold for accents, navy for text, and white or canvas for breathing room. Muted and line are supporting interface colors.</p></div><div><h3>Make the words easy to read.</h3><p>Use white on royal blue, navy on white, or navy on gold. Gold is an accent on white; use navy for small text. Keep keyboard focus visible.</p></div></div><p class="guide-note">These RGB values describe digital artwork. Screen color is not a guaranteed ink match. Ask the printer for a swatch on the chosen material and confirm their color workflow.</p></section>
-<section class="guide-section" id="type"><h2>Two supporting typefaces.</h2><div class="guide-grid"><div><p class="eyebrow">Fraunces · SemiBold 600</p><p class="type-display">Ideas worth making.</p><p>Display headings and short expressive lines. Italic is available for a brief accent. Georgia is the fallback.</p></div><div><p class="eyebrow">Public Sans · Regular 400 / SemiBold 600</p><p class="type-body">Clear, friendly instructions help students make confident design decisions.</p><p>Body copy, forms, buttons, labels, and measurements. Arial is the fallback. Both web families load from Google Fonts; fallbacks work offline.</p></div></div><p class="guide-note">The approved Business Club lettering is supplied as outlined vector artwork. These supporting fonts do not recreate that lettering. Use the supplied SVG or PDF wordmark instead of typing a replacement.</p></section>
-<section class="guide-section" id="use"><h2>Use the artwork with care.</h2><div class="guide-grid"><div><img src="assets/crest.svg" alt="Approved royal-blue and gold Matador Made crest" width="240" loading="lazy"></div><div><ul><li>Keep the shield, P, bars, laurel, and ribbon in their supplied proportions.</li><li>Give the crest room to breathe: start with clear space equal to the height of the P around it.</li><li>Use an approved one-color export when one ink is needed. Keep its open areas transparent.</li><li>Check the ribbon and fine lettering at the actual output size. Use the compact shirt version when the full lockup is too small.</li><li>Use vector SVG or PDF for production where accepted. PNG is useful for previews and supported raster workflows.</li></ul></div></div><h3>Hand the system to any agent.</h3><p>Give your agent the design system folder, the approved artwork, and a brief saying what you want to make. Agents that can read files can use the JSON or guide; agents that edit code can use the CSS directly. Custom-skill support is optional.</p><pre>Use the attached Portola design guide and tokens.
-Create [item] at [size] for [use]. Preserve the approved
-crest and outlined lettering. Use the supplied one-color
-asset if the process requires one ink. Show me a preview
-and explain any printer specifications still needed.</pre><div class="guide-downloads"><a href="portola-tokens.css" download>CSS tokens</a><a href="portola-tokens.json" download>JSON tokens</a><a href="docs/AGENT-PROJECT-BRIEF.txt" download>Website agent brief</a><a href="index.html#skill">Merchandise Printer skill</a></div></section>
-<section class="guide-section" id="website"><p class="eyebrow">Take the website with you</p><h2>Preview. Edit. Share.</h2><div class="guide-grid"><div><h3>1. Preview locally</h3><p>Keep the website folder intact. Open <code>index.html</code> for a quick look, or open a terminal inside <code>05 Student Print Studio</code> and run:</p><pre>python3 -m http.server 8000</pre><p>Visit <a href="http://localhost:8000">http://localhost:8000</a>. Stop the server with Control-C. Python 3 is optional for this preview method; an editor’s local static server also works.</p><h3>2. Edit with your agent</h3><p>Open the website folder in your agent’s coding workspace and give it the brief below. Review its preview at desktop and phone widths, generate a sample prompt, and test the downloads before publishing.</p><pre>Read docs/AGENT-PROJECT-BRIEF.txt and
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portola Design Guide | Student Print Studio</title>
+  <meta name="description" content="Colors, fonts, and artwork notes for Portola Business Club print projects. Includes instructions for using AI tools and editing the website.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;1,600&amp;family=Public+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="portola-tokens.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header shell">
+    <a class="wordmark" href="index.html">Portola<span>BUSINESS CLUB · STUDENT PRINT STUDIO</span></a>
+    <nav aria-label="Main navigation"><a class="design-nav" href="#use">Using the files</a><a class="design-nav" href="#website">Edit the website</a><a class="small-button" href="index.html#project">Project form</a></nav>
+  </header>
+  <main id="main" class="shell">
+    <section class="guide-hero" id="top">
+      <p class="eyebrow">Portola Business Club · Design guide</p><h1>Portola design guide.</h1>
+      <p>Use these colors, fonts, and artwork files for club projects. The logo comes from the students’ banner design.</p>
+      <div class="guide-downloads"><a class="button primary" href="downloads/portola-design-system.zip" download>Download the guide files</a><a class="button secondary" href="downloads/portola-design-guide.pdf" download>Read the PDF guide</a></div>
+    </section>
+    <section class="guide-section" id="colors"><h2>Club colors</h2>
+      <div class="swatches"><div class="swatch"><div class="swatch-color" style="--swatch:#0D47D9"></div><p><strong>Royal</strong><code>#0D47D9</code></p></div><div class="swatch"><div class="swatch-color" style="--swatch:#F2B83C"></div><p><strong>Gold</strong><code>#F2B83C</code></p></div><div class="swatch"><div class="swatch-color" style="--swatch:#0B2559"></div><p><strong>Navy</strong><code>#0B2559</code></p></div><div class="swatch"><div class="swatch-color" style="--swatch:#FFFFFF"></div><p><strong>White</strong><code>#FFFFFF</code></p></div><div class="swatch"><div class="swatch-color" style="--swatch:#F3F6FC"></div><p><strong>Canvas</strong><code>#F3F6FC</code></p></div><div class="swatch"><div class="swatch-color" style="--swatch:#4B5A73"></div><p><strong>Muted</strong><code>#4B5A73</code></p></div><div class="swatch"><div class="swatch-color" style="--swatch:#CAD5EA"></div><p><strong>Line</strong><code>#CAD5EA</code></p></div></div>
+      <div class="guide-grid"><div><h3>How to use the colors</h3><p>Use royal blue for large areas and main buttons, gold for small details, and navy for text. Use white or pale blue for page backgrounds. Muted and Line are for smaller text and borders.</p></div><div><h3>Make the words easy to read</h3><p>Use white text on royal blue, navy text on white, or navy text on gold. Gold can be hard to read on white, so use navy for small text.</p></div></div>
+      <p class="guide-note">Colors can look different on a screen and on paper or fabric. Ask the printer for a color sample on the material you plan to use.</p>
+    </section>
+    <section class="guide-section" id="type"><h2>Fonts for club projects</h2>
+      <div class="guide-grid"><div><p class="eyebrow">Fraunces · SemiBold 600</p><p class="type-display">School print projects.</p><p>Use Fraunces for headings and short titles. Georgia is the backup font.</p></div><div><p class="eyebrow">Public Sans · Regular 400 / SemiBold 600</p><p class="type-body">Write clear instructions for your project.</p><p>Use Public Sans for paragraphs, labels, and measurements. Arial is the backup font. The web fonts load from Google Fonts when you’re online.</p></div></div>
+      <p class="guide-note">The Business Club title is already drawn in the SVG and PDF files. Use those files for the logo instead of typing it again. These fonts are for other words in your project.</p>
+    </section>
+    <section class="guide-section" id="use"><h2>Using the logo</h2>
+      <div class="guide-grid"><div><img src="assets/crest.svg" alt="Royal-blue and gold Matador Made crest" width="240" loading="lazy"></div><div><ul>
+        <li>Keep the shield, P, bars, leaves, and ribbon in the same proportions.</li>
+        <li>Leave space around the logo. Start with a gap about as tall as the P.</li>
+        <li>For one ink color, choose a one-color file. Keep the empty areas transparent.</li>
+        <li>Check small letters at the size you plan to print. Use the compact shirt design for small spots.</li>
+        <li>Ask the printer whether they want SVG, PDF, or PNG files.</li>
+      </ul></div></div>
+      <h3>Using the guide with an AI tool</h3><p>Attach the club artwork and this guide to your AI chat. Explain what you want to make, the size, and what should stay the same. The CSS and JSON files list the design settings for tools that can read them. You can use the guide without installing a skill.</p>
+      <pre>Use the attached Portola guide and artwork.
+Help me make [item] at [size] for [use].
+Keep the club logo and lettering in their original proportions.
+Use the one-color file if the project needs one ink color.
+Show me a preview and tell me which printing details
+we still need to check.</pre>
+      <div class="guide-downloads"><a href="portola-tokens.css" download>CSS settings</a><a href="portola-tokens.json" download>JSON settings</a><a href="docs/AGENT-PROJECT-BRIEF.txt" download>Website editing instructions</a><a href="index.html#skill">AI instructions for printing</a></div>
+    </section>
+    <section class="guide-section" id="website"><p class="eyebrow">Website instructions</p><h2>Edit this website</h2>
+      <div class="guide-grid"><div><h3>1. Open a preview</h3><p>Keep the website folder together. Open <code>index.html</code> for a quick look. For a local preview server, open a terminal in the website folder and run:</p><pre>python3 -m http.server 8000</pre><p>Visit <a href="http://localhost:8000">http://localhost:8000</a>. Stop the server with Control-C. This command needs Python 3. An editor’s static preview server also works.</p>
+        <h3>2. Edit with an AI tool</h3><p>Open the website folder in an AI tool that can edit files. Describe your change and ask it to read the instructions below. Check the result on a computer and a phone, then try the form and downloads.</p>
+        <pre>Read docs/AGENT-PROJECT-BRIEF.txt and
 portola-tokens.json. Update [describe change].
-Preserve the approved artwork and prompt generator.
-Preview the result and check links, keyboard use,
-small-screen layout, and downloads. Report the files
-changed and any publishing steps still needed.</pre></div><div><h3>3. Put it online</h3><p>This is a static HTML/CSS/JavaScript site. It needs no package install, build step, server application, or API key. Upload the contents of the website folder so <code>index.html</code> is at the hosting root.</p><p><strong>A versioned route:</strong> place the site files at the root of a GitHub repository. In Settings → Pages, choose “Deploy from a branch,” then your branch and root folder. Save and check the published URL. See <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site">GitHub’s publishing guide</a>.</p><p><strong>A folder upload route:</strong> an existing Cloudflare Pages Direct Upload project can accept the site folder or ZIP through its dashboard. See <a href="https://developers.cloudflare.com/pages/get-started/direct-upload/">the Direct Upload guide</a>; Cloudflare points new static projects to Workers Static Assets.</p><p>Your agent can prepare files and use a connected hosting tool when available. Give it the chosen account, project, and destination; complete sign-in yourself if needed. No particular agent or platform is required.</p><p class="guide-note">The studio is live on <a href="https://aether-creative-studio.github.io/portola-student-print-studio/">GitHub Pages</a>. Preview local edits before pushing changes to the main branch. The form generates text locally; it does not send files to a printer or call an AI service.</p></div></div><div class="guide-downloads"><a class="button primary" href="docs/WEBSITE-GUIDE.txt" download>Save the website instructions</a><a class="button secondary" href="index.html">Back to the studio</a></div></section>
-</main><footer class="shell site-footer"><a class="wordmark" href="index.html">Portola<span>BUSINESS CLUB</span></a><p>A classroom resource by Aether Creative Studio.</p><a href="https://www.aethercreative.studio/">Visit the studio</a></footer></body></html>
+Keep the club artwork and prompt form working.
+Check the pages on large and small screens.
+Test keyboard use, the form, and the downloads.
+Tell me which files changed.</pre>
+      </div><div><h3>3. Publish your changes</h3><p>This site uses HTML, CSS, and JavaScript files. It does not need a build step. Keep <code>index.html</code> at the top level of the website folder.</p>
+        <p>The site is published from the <code>main</code> branch in its <a href="https://github.com/Aether-Creative-Studio/portola-student-print-studio">GitHub repository</a>. Pushing changes to that branch updates the site.</p>
+        <p>For your own copy, put the website files in a GitHub repository. In Settings → Pages, choose “Deploy from a branch,” then select your branch and root folder. Save and check the URL GitHub provides. See <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site">GitHub’s publishing instructions</a>.</p>
+        <p>For another static host, upload the website folder’s contents and follow that host’s instructions.</p>
+        <p>Your AI tool can help edit the files and explain the publishing steps. What it can do depends on which tools and account access it has.</p>
+        <p class="guide-note">This site is published on <a href="https://aether-creative-studio.github.io/portola-student-print-studio/">GitHub Pages</a>. The form builds a prompt on your device. You choose an AI tool and attach your artwork yourself.</p>
+      </div></div>
+      <div class="guide-downloads"><a class="button primary" href="docs/WEBSITE-GUIDE.txt" download>Save the website instructions</a><a class="button secondary" href="index.html">Back to the project page</a></div>
+    </section>
+  </main>
+  <footer class="shell site-footer"><p>Portola Middle School · Business Club</p><a href="#top">Back to top</a></footer>
+</body>
+</html>

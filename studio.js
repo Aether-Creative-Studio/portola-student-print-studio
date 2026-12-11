@@ -13,15 +13,15 @@
     const filenames = Array.from(form.elements.files.files, (file) => file.name);
     const formats = data.getAll('format');
     const lines = [
-      'Use $merchandise-printer to help me create this student print project.',
+      'Help me create this school print project.',
       '',
       `Product: ${value('product')}`,
       `Project: ${value('idea')}`,
-      `Finished artwork size: ${value('dimensions') || 'Help me choose a suitable finished size, with units.'}`,
-      `Placement or use: ${value('placement') || 'Help me choose a suitable placement.'}`,
-      `Preserve: ${value('preserve') || 'Review the attached artwork and preserve the approved wording and identity.'}`,
-      `Printer and material: ${value('printer') || 'A printer has not been selected. Identify provisional settings and questions to confirm.'}`,
-      `Deliverables: ${formats.length ? formats.join(', ') : 'Recommend suitable source and production formats.'}`,
+      `Finished size: ${value('dimensions') || 'Help me choose a finished size in inches or centimeters.'}`,
+      `Where it will go: ${value('placement') || 'Help me choose a suitable placement.'}`,
+      `Keep the same: ${value('preserve') || 'Keep the approved words, colors, and proportions of the attached artwork.'}`,
+      `Printing details: ${value('printer') || 'We have not chosen a printer. Tell me what we still need to check.'}`,
+      `Files needed: ${formats.length ? formats.join(', ') : 'Help me choose file types for editing and printing.'}`,
     ];
     if (filenames.length) {
       lines.push(`Artwork filenames to attach in this chat: ${filenames.join(', ')}`);
@@ -30,7 +30,7 @@
     }
     lines.push(
       '',
-      'Use the details above as the project brief. Ask only for important missing information. Explain the main design decisions and preserve the proportions of the artwork. Verify the final exported files and identify any requirements still to confirm with the printer.'
+      'Use these answers to plan the project. Ask for important missing details. Keep the artwork in its original proportions and explain your choices. Check the final files and tell me what we still need to confirm with the printer. If I attach the Merchandise Printer instructions, follow them.'
     );
     return lines.join('\n');
   }
@@ -40,7 +40,7 @@
     copyButton.disabled = false;
     saveButton.disabled = false;
     copyButton.textContent = 'Copy prompt';
-    status.textContent = 'Ready. Copy this into your agent chat and attach your artwork.';
+    status.textContent = 'Ready. Copy this into your AI chat and attach your artwork.';
   }
 
   form.addEventListener('submit', (event) => {
@@ -57,7 +57,7 @@
     if (output.value) {
       copyButton.disabled = true;
       saveButton.disabled = true;
-      status.textContent = 'Your brief has changed. Generate the prompt again to include your edits.';
+      status.textContent = 'Your answers have changed. Make the prompt again to include your edits.';
     }
   });
 
@@ -65,7 +65,7 @@
     if (output.value) {
       copyButton.disabled = true;
       saveButton.disabled = true;
-      status.textContent = 'Your brief has changed. Generate the prompt again to include your edits.';
+      status.textContent = 'Your answers have changed. Make the prompt again to include your edits.';
     }
     if (event.target.name !== 'product') return;
     const hints = {
@@ -84,11 +84,11 @@
       if (!navigator.clipboard?.writeText) throw new Error('Clipboard is unavailable');
       await navigator.clipboard.writeText(output.value);
       copyButton.textContent = 'Copied';
-      status.textContent = 'Prompt copied. Paste it into your agent chat with the skill and artwork.';
+      status.textContent = 'Prompt copied. Paste it into your AI chat with your artwork.';
     } catch {
       output.focus();
       output.select();
-      status.textContent = 'The prompt is selected. Use your device’s Copy command, then paste it into your agent.';
+      status.textContent = 'The prompt is selected. Use your device’s Copy command, then paste it into your AI chat.';
     }
   });
 
@@ -99,7 +99,7 @@
     link.download = 'student-print-project.txt';
     link.click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
-    status.textContent = 'Your prompt text file is ready. Attach your actual artwork in the agent chat.';
+    status.textContent = 'Your prompt text file is ready. Attach your artwork in the AI chat.';
   });
 
   document.querySelector('#use-example').addEventListener('click', () => {
@@ -113,6 +113,6 @@
     generatePrompt();
     document.querySelector('#project').scrollIntoView({ behavior: 'smooth', block: 'start' });
     form.elements.idea.focus({ preventScroll: true });
-    status.textContent = 'Banner example loaded. Edit the details to fit your project and regenerate the prompt.';
+    status.textContent = 'Banner example loaded. Change the answers for your project, then make a new prompt.';
   });
 })();

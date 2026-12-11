@@ -1,6 +1,6 @@
 # Portola Student Print Studio
 
-A student print studio for Portola Business Club, with a project prompt builder, banner and merchandise examples, design guidelines, and a reusable AI agent skill. A classroom resource by Aether Creative Studio, built around the students’ approved artwork.
+A classroom resource for Portola Middle School Business Club. Students can plan a print project, read a banner example, and download club artwork and optional AI instructions.
 
 **Live website:** [https://aether-creative-studio.github.io/portola-student-print-studio/](https://aether-creative-studio.github.io/portola-student-print-studio/)
 
@@ -53,6 +53,5 @@ Future pushes to the publishing branch update the site. Keep relative paths inta
 
 - [Editable merchandise kit in Figma](https://www.figma.com/design/GrpfaBSN2eW906qUFsNmEn/Portola-Middle-School?node-id=78-23)
 - [Final project presentation](https://www.figma.com/slides/oKWR4qZVRxU0NxFygiIZUf/Portola-Middle-School---Deliverable?node-id=1-42)
-- [Aether Creative Studio](https://www.aethercreative.studio/)
 
 The print downloads retain the project’s provisional production setup. Confirm the printer’s requirements and approve their proof before production.
