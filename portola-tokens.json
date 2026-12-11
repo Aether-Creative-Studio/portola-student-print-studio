@@ -1,0 +1,30 @@
+{
+  "name": "Portola Business Club",
+  "version": "1.0",
+  "color": {
+    "royal": "#0D47D9",
+    "gold": "#F2B83C",
+    "navy": "#0B2559",
+    "white": "#FFFFFF",
+    "canvas": "#F3F6FC",
+    "muted": "#4B5A73",
+    "line": "#CAD5EA"
+  },
+  "typography": {
+    "display": {
+      "family": "Fraunces",
+      "fallback": "Georgia, serif",
+      "weight": 600
+    },
+    "body": {
+      "family": "Public Sans",
+      "fallback": "Arial, sans-serif",
+      "weight": 400
+    },
+    "label": {
+      "family": "Public Sans",
+      "weight": 600
+    }
+  },
+  "note": "Supporting typography only. Keep the approved outlined logo lettering as supplied artwork. RGB values are not a physical ink specification."
+}

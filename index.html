@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Print Studio | Aether Creative Studio</title>
+  <meta name="description" content="Turn student artwork into shirts, totes, stickers, and banners. Build a project prompt, explore a real example, and download the Merchandise Printer agent skill.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;1,600&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="portola-tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="studio.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header shell">
+    <a class="wordmark" href="#top" aria-label="Portola Business Club, top of page">Portola<span>BUSINESS CLUB · STUDENT PRINT STUDIO</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#example">Banner example</a>
+      <a class="design-nav" href="design-system.html">Design guide</a>
+      <a href="#skill">Agent skill</a>
+      <a class="small-button" href="#project">Start a project</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero shell" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Student Print Studio</p>
+        <h1 id="hero-title">Your ideas.<br><span>Made tangible.</span></h1>
+        <p class="hero-description">Take your artwork from a first idea to a shirt, sticker, tote, or banner. Learn the design decisions along the way, with a little help from your AI agent.</p>
+        <a class="button primary" href="#project">Build your project prompt</a>
+        <p class="hero-note">Portola Business Club · A classroom resource by Aether Creative Studio.</p>
+      </div>
+      <div class="hero-art" role="img" aria-label="The Portola students’ Matador Made crest printed on a natural canvas tote, beside a matching round Business Club sticker.">
+        <div class="art-grid" aria-hidden="true"></div>
+        <div class="tote" aria-hidden="true">
+          <div class="tote-handle handle-left"></div><div class="tote-handle handle-right"></div>
+          <div class="tote-body"><div class="tote-seam"></div><img src="assets/tote-artwork.svg" alt="" width="190" height="176"></div>
+        </div>
+        <div class="sticker" aria-hidden="true"><img src="assets/sticker.svg" alt="" width="210" height="210"></div>
+        <p class="art-caption">Made by students. Ready for the real world.</p>
+      </div>
+    </section>
+
+    <section class="intro shell" aria-labelledby="intro-title">
+      <h2 id="intro-title">You’re the designer.<br>Your agent helps you make it.</h2>
+      <div><p>You choose the ideas, artwork, and direction. The Merchandise Printer skill gives your agent a way to help with layouts, one-color versions, file checks, and the questions to ask a printer.</p><p>Start with what you know. Your agent can help you figure out the rest.</p></div>
+    </section>
+
+    <section class="project-section" id="project" aria-labelledby="project-title">
+      <div class="shell">
+        <div class="section-heading"><p class="eyebrow">Make a start</p><h2 id="project-title">What are we making?</h2><p>Build a brief, then take it to your agent with your artwork.</p></div>
+        <div class="project-workspace">
+          <form id="project-form" class="project-form">
+            <fieldset class="product-field"><legend>Choose your product</legend><div class="product-options">
+              <label><input type="radio" name="product" value="T-shirt" checked><span>T-shirt</span></label>
+              <label><input type="radio" name="product" value="Tote bag"><span>Tote bag</span></label>
+              <label><input type="radio" name="product" value="Sticker"><span>Sticker</span></label>
+              <label><input type="radio" name="product" value="Banner"><span>Banner</span></label>
+            </div></fieldset>
+            <div class="field"><label for="idea">Tell us your idea</label><textarea id="idea" name="idea" rows="3" required maxlength="2000" placeholder="A club shirt for our next school event. Use our approved crest and make a one-color version."></textarea></div>
+            <div class="field-row">
+              <div class="field"><label for="dimensions">Artwork size</label><input id="dimensions" name="dimensions" maxlength="150" placeholder="e.g., 3½ inches wide"><p class="field-help" id="size-help">A starting width is fine if you haven’t measured yet.</p></div>
+              <div class="field"><label for="placement">Placement or use</label><input id="placement" name="placement" maxlength="200" placeholder="e.g., left chest"></div>
+            </div>
+            <div class="field"><label for="preserve">What should stay?</label><input id="preserve" name="preserve" maxlength="500" placeholder="Our crest, school colors, and Business Club wording"></div>
+            <div class="field"><label for="files">Add artwork filenames <span class="optional">(optional)</span></label><input id="files" name="files" type="file" multiple><p class="field-help">This form uses filenames only. Attach the actual files when you open your agent chat.</p></div>
+            <div class="field"><label for="printer">Printer or material details <span class="optional">(optional)</span></label><textarea id="printer" name="printer" rows="2" maxlength="2000" placeholder="Natural canvas tote, one blue ink. We haven’t chosen a printer yet."></textarea></div>
+            <fieldset class="formats-field"><legend>Which files do you need?</legend><div class="format-options">
+              <label><input type="checkbox" name="format" value="Vector PDF" checked>Vector PDF</label>
+              <label><input type="checkbox" name="format" value="SVG" checked>SVG</label>
+              <label><input type="checkbox" name="format" value="Transparent PNG" checked>Transparent PNG</label>
+              <label><input type="checkbox" name="format" value="Editable source">Editable source</label>
+            </div></fieldset>
+            <button class="button primary" type="submit">Generate my prompt</button>
+          </form>
+          <aside class="prompt-panel" aria-labelledby="prompt-title">
+            <div class="prompt-header"><span class="prompt-mark" aria-hidden="true">✳</span><div><p class="eyebrow">Take it to your agent</p><h3 id="prompt-title">Your project prompt</h3></div></div>
+            <label class="visually-hidden" for="generated-prompt">Generated project prompt</label>
+            <textarea id="generated-prompt" rows="18" readonly placeholder="Your prompt will appear here. Fill in your idea, then select Generate my prompt."></textarea>
+            <div class="prompt-actions"><button class="button primary" id="copy-prompt" type="button" disabled>Copy prompt</button><button class="button secondary" id="download-prompt" type="button" disabled>Save as text</button></div>
+            <p id="prompt-status" role="status" aria-live="polite">Your artwork stays on your device.</p>
+            <div class="agent-start"><h4>Then open your agent</h4><p>Give it the skill, paste your prompt, and attach your artwork. The skill guides the work using the editing tools your agent has available.</p><a href="downloads/merchandise-printer-class-kit.zip" download>Download the agent skill</a></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="example shell" id="example" aria-labelledby="example-title">
+      <div class="section-heading"><p class="eyebrow">A real classroom project</p><h2 id="example-title">One identity.<br>A different kind of canvas.</h2><p>Portola Middle School’s Business Club designed an outdoor banner. The same artwork became a companion banner for the front of their folding table.</p></div>
+      <div class="banner-comparison">
+        <figure class="outdoor-example"><div class="example-image"><img src="assets/outdoor-banner.webp" alt="Student-designed royal-blue outdoor banner with the Matador Made crest, Portola Middle School, Business Club, and Empowering Young Entrepreneurs." width="1600" height="800" loading="lazy"></div><figcaption><strong>Outdoor banner</strong><span>96 × 48 inches</span></figcaption></figure>
+        <figure class="table-example"><div class="example-image"><img src="assets/table-banner.webp" alt="The same student artwork rearranged into a wider table-front banner, with the crest on the left and large lettering on the right." width="1600" height="435" loading="lazy"></div><figcaption><strong>Table-front banner</strong><span>92 × 25 inches</span></figcaption></figure>
+      </div>
+      <div class="example-explanation"><h3>The layout changes with the space.</h3><p>The crest and lettering keep their proportions. The wider composition gives the title room to read. On the measured table, the banner leaves 1.65 inches at each side and about 2.6 inches above the floor when hung immediately below the tabletop.</p><button class="text-button" type="button" id="use-example">Use this project as a starting point</button></div>
+      <p class="example-footnote">The table is 95.3 inches wide and 29.1 inches tall, with a 1.5-inch tabletop. The prepared table-front PDF includes ⅛-inch bleed. Confirm attachment and printer requirements before production.</p>
+      <div class="example-downloads"><a href="downloads/table-front-banner.pdf" download>Download table-front PDF</a><a href="downloads/portola-student-merchandise.zip" download>Explore the merchandise artwork</a></div>
+    </section>
+
+    <section class="skill-section" id="skill" aria-labelledby="skill-title"><div class="shell skill-layout">
+      <div><p class="eyebrow">Keep making</p><h2 id="skill-title">A little guidance<br>for your next big idea.</h2><p>The Merchandise Printer skill helps your agent ask useful questions, explain design choices, and prepare artwork for printing.</p><a class="button primary" href="downloads/merchandise-printer-class-kit.zip" download>Download the class skill kit</a><p class="download-detail">ZIP · Skill, classroom guide, and optional PDF inspector</p></div>
+      <div class="skill-details">
+        <details open><summary>How do I start?</summary><p>Download and unzip the class kit. Give the <code>merchandise-printer</code> folder to an agent environment that supports custom skills. Follow the included classroom guide for using it as <code>$merchandise-printer</code>.</p><p>If your agent accepts file instructions, attach <a href="downloads/merchandise-printer-SKILL.md" download>the skill instructions</a> and the referenced files from the kit.</p></details>
+        <details><summary>Can the agent help me from scratch?</summary><p>Yes. Start with “Use $merchandise-printer to help me start a print project.” It will help define what you’re making and gather the useful details. You make the creative decisions.</p></details>
+        <details><summary>Do I need the original design program?</summary><p>Editable source and a compatible editor make changes to text and layouts easier. A vector PDF or SVG can support resizing, recoloring, and some shape edits. A screenshot gives the agent a visual reference. Its ability to edit files depends on its available tools.</p></details>
+        <details><summary>What should I check with the printer?</summary><p>Confirm finished size, material, accepted files, color setup, bleed, and finishing. Check small lettering at the actual print size and approve the printer’s proof before ordering.</p></details>
+      </div>
+    </div></section>
+
+    <section class="design-callout shell" aria-labelledby="design-title">
+      <div><p class="eyebrow">The Portola basics</p><h2 id="design-title">A shared starting point.</h2><p>Keep the club’s colors, lettering, and artwork working together. The short design guide includes tokens, usage tips, and instructions for previewing, publishing, and editing this website with your agent.</p></div>
+      <div><div class="palette-strip" aria-hidden="true"><span class="royal"></span><span class="gold"></span><span class="navy"></span></div><a class="button primary" href="design-system.html">Explore the design system</a></div>
+    </section>
+  </main>
+  <footer class="shell site-footer"><a class="wordmark" href="#top">Portola<span>BUSINESS CLUB</span></a><p>Thoughtful design. Shared with the next generation.</p><a href="https://www.aethercreative.studio/">Visit the studio</a></footer>
+</body>
+</html>

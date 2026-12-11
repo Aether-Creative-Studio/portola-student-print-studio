@@ -1,0 +1,10 @@
+# Working on Student Print Studio
+
+Read `README.md`, `docs/AGENT-PROJECT-BRIEF.txt`, and `portola-tokens.json` before making changes.
+
+- This is a buildless static site. Preserve its simple HTML/CSS/JavaScript structure unless the requested change requires otherwise.
+- Keep CSS and JSON tokens aligned. Preserve the approved crest and outlined lettering in `assets/`.
+- Keep form labels, keyboard focus, responsive layout, prompt generation, copy/save, and example prefill working.
+- The file picker uses filenames only. It does not upload files. Keep this behavior unless explicitly asked to change it.
+- Preview with `python3 -m http.server 8000`. Check desktop and phone widths, a generated prompt, changed-brief handling, links, and downloads.
+- Publishing and editing instructions are in `docs/WEBSITE-GUIDE.txt`. Report the files changed and any checks you could not complete.

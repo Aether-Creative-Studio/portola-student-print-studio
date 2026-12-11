@@ -1,0 +1,55 @@
+STUDENT PRINT STUDIO — PREVIEW, EDIT, AND PUBLISH
+Prepared December 10, 2026 | Aether Creative Studio for Portola Business Club
+
+PREVIEW
+Open index.html for a quick look. For full browser behavior, open a terminal
+inside "05 Student Print Studio" and run:
+  python3 -m http.server 8000
+Then open http://localhost:8000. Stop with Control-C. Python 3 must be available
+for this command. An editor's static preview server is an alternative.
+
+EDIT WITH ANY AGENT
+Give an agent the website folder, the design system, and your requested change.
+Start with docs/AGENT-PROJECT-BRIEF.txt. An agent needs file/code-editing tools
+to change the site. A chat-only agent can propose edits for you to apply.
+Use the CSS tokens in portola-tokens.css and keep portola-tokens.json aligned.
+The approved logo is supplied artwork; do not retype it using the web fonts.
+Keep files together. Relative links support a domain root or a subdirectory.
+
+BEFORE PUBLISHING
+Check desktop and phone widths, both pages, keyboard focus, a generated prompt,
+copy and Save as text, the example prefill, and every download link. Confirm
+that changing the form requires regeneration. Google Fonts supplies Fraunces
+and Public Sans when online; Georgia and Arial are the offline fallbacks.
+The form runs locally, uses filenames only, and calls no AI service or printer.
+
+GET LIVE
+The site is plain HTML/CSS/JS. No build command, package install, server-side
+runtime, environment variables, or API key is needed. Publish the WEBSITE
+folder's CONTENTS, with index.html at the root of the hosting destination.
+Do not upload the entire seven-folder handoff as a public website.
+
+GitHub Pages (versioned publishing):
+Put website files at repository root, including .nojekyll. In repository
+Settings > Pages, select Deploy from a branch, your branch, /(root), then Save.
+Verify the URL shown in Pages. Future changes to that branch republish the site.
+Official guide:
+https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+
+Folder upload:
+An existing Cloudflare Pages Direct Upload project accepts a website folder
+or ZIP through its dashboard. Cloudflare currently directs new static projects
+to Workers Static Assets; follow its current setup guide if starting fresh.
+https://developers.cloudflare.com/pages/get-started/direct-upload/
+
+Your agent can prepare and publish using available hosting tools after you
+choose the account/project/destination. Handle sign-in in your own account.
+An agent without connected hosting access can prepare the folder for upload.
+Test both pages and downloads on the live URL. Save the URL with project links.
+Keep the previous deployment/source revision for rollback. Use the host's
+custom-domain setup only after the site URL works.
+
+STATUS
+The packaged site is local and has not been published. No hosted URL is claimed.
+These instructions were checked against official host documentation on
+December 10, 2026. Hosting interfaces can change.

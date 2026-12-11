@@ -1,0 +1,12 @@
+/* Portola Business Club • v1.0. RGB screen/reference tokens. */
+:root {
+  --portola-royal: #0D47D9;
+  --portola-gold: #F2B83C;
+  --portola-navy: #0B2559;
+  --portola-white: #FFFFFF;
+  --portola-canvas: #F3F6FC;
+  --portola-muted: #4B5A73;
+  --portola-line: #CAD5EA;
+  --portola-font-display: 'Fraunces', Georgia, serif;
+  --portola-font-body: 'Public Sans', Arial, sans-serif;
+}

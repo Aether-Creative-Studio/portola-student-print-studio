@@ -1,0 +1,35 @@
+PORTOLA STUDENT PRINT STUDIO — BRIEF FOR ANY AGENT
+
+This folder is a buildless static website: HTML, CSS, JavaScript, local artwork,
+and downloads. No framework, package install, API, or backend is required.
+
+Read portola-tokens.json and the design guide before making changes.
+- index.html: prompt form, banner example, skill introduction.
+- design-system.html: palette, typography, usage, agent and website guide.
+- portola-tokens.css / .json: shared brand values; keep them in agreement.
+- styles.css: responsive layout and brand application.
+- studio.js: local prompt generation, copy, save, and example-prefill behavior.
+- assets/: approved student artwork and banner previews.
+- downloads/: student-ready skill, artwork, banner PDFs, and design guide.
+
+Preserve the students' crest and outlined lettering. Use supplied SVG/PDFs.
+Supporting typography is Fraunces 600 and Public Sans 400/600; system fonts
+are fallbacks. Keep the website usable when remote fonts cannot load.
+Use royal #0D47D9, gold #F2B83C, navy #0B2559 and the supporting tokens.
+
+Make the requested edit directly in the relevant source file. Preserve existing
+form labels, keyboard focus, mobile layout, prompt generation, copy/save,
+and example prefill. The file picker uses filenames only, never uploads files.
+Don't add tracking, AI calls, file submission, or a backend without a new brief.
+
+Preview by running python3 -m http.server 8000 from this folder; open
+http://localhost:8000. Alternatively use the editor's static preview server.
+Check desktop and phone widths, links/downloads, a generated prompt, stale
+prompt handling, copy/save, and keyboard navigation. Report meaningful limits.
+
+To publish: use the user's chosen static host and destination. Upload THIS
+folder's contents, with index.html at the hosting root. No build command.
+See docs/WEBSITE-GUIDE.txt. Do not infer a hosting account or replace another
+site. Keep the previous deployed version so edits can be rolled back.
+
+Task to perform: [write the desired change here]
