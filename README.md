@@ -2,6 +2,10 @@
 
 A classroom resource for Portola Middle School Business Club. Students can plan a print project, read a banner example, and download club artwork and optional AI instructions.
 
+![Portola Business Club table-front banner with matching tote bags, crest stickers, and packaged merchandise at an outdoor school table.](assets/table-front-with-products.jpg)
+
+*AI-generated mockup showing the table-front banner and matching products together.*
+
 **Live website:** [https://aether-creative-studio.github.io/portola-student-print-studio/](https://aether-creative-studio.github.io/portola-student-print-studio/)
 
 ## Preview
@@ -24,7 +28,7 @@ The form creates a prompt locally. It uses artwork filenames only; attach the ac
 - `design-system.html` — colors, typography, artwork guidance, and website instructions.
 - `portola-tokens.css` and `portola-tokens.json` — shared design tokens.
 - `styles.css` and `studio.js` — responsive styling and prompt behavior.
-- `assets/` — approved artwork and banner previews.
+- `assets/` — approved artwork, banner previews, and the table-and-products highlight image.
 - `favicon.svg`, `favicon.ico`, `favicon-32x32.png`, and `apple-touch-icon.png` — browser and bookmark icons made from the club shield.
 - `downloads/` — skill kit, artwork, banner PDFs, and design guide.
 - `docs/` — website and agent handoff instructions.

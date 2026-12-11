@@ -23,6 +23,7 @@ Keep the students' approved Matador Made crest, lettering, and artwork proportio
 
 ## Print downloads
 
+- [Table and products mockup](assets/table-front-with-products.jpg): AI-generated illustration of the table-front banner with matching merchandise. A visual example, not a production file.
 - [Table-front banner PDF](downloads/table-front-banner.pdf): 92 × 25-inch finished size, with ⅛-inch provisional bleed. Confirm mounting and printer requirements.
 - [Club artwork](downloads/portola-student-merchandise.zip): Supplied apparel and accessory artwork.
 - [Design system files](downloads/portola-design-system.zip): Guide, tokens, and usage documents.

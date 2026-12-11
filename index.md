@@ -19,6 +19,8 @@ The prompt form needs JavaScript. The guides and downloads are available without
 
 The students' outdoor banner is 96 × 48 inches. The same approved artwork was rearranged for a 92 × 25-inch table-front banner. The individual shield and lettering keep their proportions.
 
+An [illustrative table-and-products mockup](https://aether-creative-studio.github.io/portola-student-print-studio/assets/table-front-with-products.jpg) shows the banner with matching tote bags, stickers, and packaged merchandise at an outdoor school table. This is an AI-generated mockup; use the print files and measurements for production.
+
 The table measures 95.3 inches across the front and 29.1 inches from the floor to the top surface, with a 1.5-inch tabletop. Side clearance is (95.3 − 92) / 2 = 1.65 inches per side. If the banner hangs immediately below the tabletop, floor clearance is 29.1 − 1.5 − 25 = 2.6 inches. A lower mounting position reduces that clearance.
 
 The table-front PDF includes ⅛-inch provisional bleed. Confirm the attachment method, material, color, bleed, and finishing with the chosen printer. Measure your own table before adapting the example.

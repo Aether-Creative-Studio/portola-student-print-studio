@@ -40,6 +40,11 @@ h1,h2,h3{font-family:var(--portola-font-display);letter-spacing:-.035em;font-wei
 
 .formats-field .field-help{margin-top:.75rem}
 
+.project-highlight{margin-top:2.5rem}
+.project-highlight picture{display:block;border:1px solid var(--line);background:var(--panel)}
+.project-highlight img{width:100%;height:auto;aspect-ratio:1753/897}
+.project-highlight figcaption{flex-wrap:wrap;align-items:baseline;row-gap:.35rem}
+
 /* Keep focus visible, helper text connected, and long words within the page. */
 .field input,.field textarea,.prompt-panel>textarea{scroll-margin-block:2rem}
 .guide-section pre:focus-visible{outline:2px solid var(--accent);outline-offset:4px}

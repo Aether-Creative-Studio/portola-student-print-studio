@@ -87,6 +87,9 @@ for name, page in pages.items():
         for key in ['href', 'src']:
             if attrs.get(key):
                 local_link(attrs[key], name)
+        for candidate in attrs.get('srcset', '').split(','):
+            if candidate.strip():
+                local_link(candidate.strip().split()[0], name)
         for key in ['aria-labelledby', 'aria-describedby']:
             for ref in attrs.get(key, '').split():
                 assert ref in page.ids, f'Unresolved {key}: {ref}'
