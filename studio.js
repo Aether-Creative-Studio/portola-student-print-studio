@@ -6,6 +6,8 @@
   const status = document.querySelector('#prompt-status');
   const copyButton = document.querySelector('#copy-prompt');
   const saveButton = document.querySelector('#download-prompt');
+  document.querySelector('#generate-prompt').disabled = false;
+  const scrollBehavior = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
 
   function buildPrompt() {
     const data = new FormData(form);
@@ -49,7 +51,7 @@
     generatePrompt();
     output.focus({ preventScroll: true });
     if (window.matchMedia('(max-width: 760px)').matches) {
-      output.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      output.scrollIntoView({ behavior: scrollBehavior(), block: 'center' });
     }
   });
 
@@ -111,7 +113,7 @@
     form.elements.printer.value = 'No printer selected. Prepare RGB artwork with a labeled ⅛-inch bleed alternate. Confirm attachment and final printer specifications before production.';
     form.elements.files.value = '';
     generatePrompt();
-    document.querySelector('#project').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    document.querySelector('#project').scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
     form.elements.idea.focus({ preventScroll: true });
     status.textContent = 'Banner example loaded. Change the answers for your project, then make a new prompt.';
   });

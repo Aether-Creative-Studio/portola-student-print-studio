@@ -19,8 +19,8 @@ Keep files together. Relative links support a domain root or a subdirectory.
 BEFORE PUBLISHING
 Check desktop and phone widths, both pages, keyboard focus, a generated prompt,
 copy and Save as text, the example prefill, and every download link. Confirm
-that changing the form requires regeneration. Google Fonts supplies Fraunces
-and Public Sans when online; Georgia and Arial are the offline fallbacks.
+that changing the form requires regeneration. The included WOFF2 files supply Fraunces
+and Public Sans; Georgia and Arial are the fallbacks.
 The form runs locally, uses filenames only, and calls no AI service or printer.
 
 GET LIVE

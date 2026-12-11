@@ -29,7 +29,7 @@ The form creates a prompt locally. It uses artwork filenames only; attach the ac
 - `downloads/` — skill kit, artwork, banner PDFs, and design guide.
 - `docs/` — website and agent handoff instructions.
 
-Fraunces and Public Sans load from Google Fonts when online; Georgia and Arial are the fallbacks. Use the supplied outlined logo artwork for the approved lettering.
+Fraunces and Public Sans are included as local WOFF2 files in `assets/fonts/`, with their open font licenses. Georgia and Arial are the fallbacks. Use the supplied outlined logo artwork for the approved lettering.
 
 ## Edit with any agent
 
@@ -56,3 +56,9 @@ Future pushes to the publishing branch update the site. Keep relative paths inta
 - [Final project presentation](https://www.figma.com/slides/oKWR4qZVRxU0NxFygiIZUf/Portola-Middle-School---Deliverable?node-id=1-42)
 
 The print downloads retain the project’s provisional production setup. Confirm the printer’s requirements and approve their proof before production.
+
+## Accessibility, search, and agent discovery
+
+Both pages include canonical and social metadata, descriptive image alternatives, and JSON-LD matching the visible content. `sitemap.xml` lists the two canonical pages. `llms.txt`, `index.md`, and `design-system.md` provide text references for agents. Keep these files and the JSON-LD in sync when content changes.
+
+The project-level `robots.txt` is a template for a future domain-root deployment. On the current GitHub Pages project URL, only the host-root `/robots.txt` can control crawling; a missing root file permits crawling by default. The meta robots tags allow indexing. See `docs/ACCESSIBILITY-SEO-AEO.md` for audit results, repeatable checks, and hosting limits.

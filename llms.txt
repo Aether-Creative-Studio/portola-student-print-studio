@@ -1,0 +1,33 @@
+# Portola Student Print Studio
+
+> A classroom resource for Portola Middle School Business Club. Students plan shirts, totes, stickers, and banners, download the club artwork, and create a project prompt to use with an AI tool of their choice.
+
+Base URL: https://aether-creative-studio.github.io/portola-student-print-studio/
+
+The form runs on the student's device. It records artwork filenames only; it does not upload files, generate artwork, or call an AI service. Students copy the prompt into their chosen AI chat and attach their actual artwork there. Review the result with a teacher and the printer before production.
+
+Keep the students' approved Matador Made crest, lettering, and artwork proportions. The supplied print files contain provisional production choices, not a printer-approved specification. The table-front example is specific to the measured table, not a default size for other tables.
+
+## Pages
+
+- [Project planner and banner example](index.md): Text version of the form instructions, 96 × 48-inch outdoor banner and 92 × 25-inch table-front example, and common questions.
+- [Design and website guide](design-system.md): Club colors, typography, artwork guidance, previewing, editing with any capable agent, and publishing.
+
+## Agent resources
+
+- [Merchandise Printer instructions](downloads/merchandise-printer-SKILL.md): How to plan, adapt, inspect, and prepare print artwork. The ZIP includes the referenced files.
+- [Classroom skill kit](downloads/merchandise-printer-class-kit.zip): Complete skill and classroom introduction.
+- [Website editing brief](docs/AGENT-PROJECT-BRIEF.txt): Editing constraints, tools, and checks for this static website.
+- [Preview and publishing instructions](docs/WEBSITE-GUIDE.txt): Local preview and static hosting steps.
+- [Design tokens](portola-tokens.json): Portable color and typography values.
+
+## Print downloads
+
+- [Table-front banner PDF](downloads/table-front-banner.pdf): 92 × 25-inch finished size, with ⅛-inch provisional bleed. Confirm mounting and printer requirements.
+- [Club artwork](downloads/portola-student-merchandise.zip): Supplied apparel and accessory artwork.
+- [Design system files](downloads/portola-design-system.zip): Guide, tokens, and usage documents.
+
+## Optional
+
+- [Website source](https://github.com/Aether-Creative-Studio/portola-student-print-studio): Editable HTML, CSS, JavaScript, assets, and documentation.
+- [Accessibility, search, and agent-discovery audit](docs/ACCESSIBILITY-SEO-AEO.md): Checks and practical limits.

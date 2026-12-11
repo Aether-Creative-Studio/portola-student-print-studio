@@ -1,0 +1,6 @@
+# For domain-root hosting. A robots.txt in a subdirectory cannot control crawlers.
+# Current project hosting: https://aether-creative-studio.github.io/portola-student-print-studio/
+User-agent: *
+Allow: /
+
+Sitemap: https://aether-creative-studio.github.io/portola-student-print-studio/sitemap.xml

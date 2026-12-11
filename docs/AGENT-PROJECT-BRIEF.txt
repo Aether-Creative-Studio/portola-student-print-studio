@@ -14,10 +14,12 @@ Read portola-tokens.json and the design guide before making changes.
 - studio.js: local prompt generation, copy, save, and example-prefill behavior.
 - assets/: approved student artwork and banner previews.
 - downloads/: student-ready skill, artwork, banner PDFs, and design guide.
+- llms.txt, index.md, design-system.md: agent-readable references; keep accurate.
+- sitemap.xml and page metadata/JSON-LD: keep canonical URLs and facts aligned.
 
 Preserve the students' crest and outlined lettering. Use supplied SVG/PDFs.
 Supporting typography is Fraunces 600 and Public Sans 400/600; system fonts
-are fallbacks. Keep the website usable when remote fonts cannot load.
+are fallbacks. Keep the website usable when the included fonts cannot load.
 Use royal #0D47D9, gold #F2B83C, navy #0B2559 and the supporting tokens.
 
 Make the requested edit directly in the relevant source file. Preserve existing
@@ -29,6 +31,8 @@ Preview by running python3 -m http.server 8000 from this folder; open
 http://localhost:8000. Alternatively use the editor's static preview server.
 Check desktop and phone widths, links/downloads, a generated prompt, stale
 prompt handling, copy/save, and keyboard navigation. Report meaningful limits.
+Run python3 scripts/check-site.py and node --check studio.js. The audit guide
+at docs/ACCESSIBILITY-SEO-AEO.md explains Lighthouse and hosting limits.
 
 To publish: use the user's chosen static host and destination. Upload THIS
 folder's contents, with index.html at the hosting root. No build command.
