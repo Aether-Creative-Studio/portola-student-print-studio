@@ -1,6 +1,6 @@
 # Portola Student Print Studio: website checks
 
-Reviewed December 10, 2026. Scope: the project planner and design guide.
+Reviewed December 10-11, 2026. Scope: the project planner and design guide.
 
 ## Lighthouse
 
@@ -11,9 +11,20 @@ Lighthouse 13.8.0, Chrome headless, default simulated mobile throttling. The ini
 | Project planner | 82 | 96 | 100 | 100 |
 | Design guide | 98 | 100 | 100 | 100 |
 
-The updated local preview scored 100 in all four categories on both pages. Scores are lab measurements, not a guarantee for every device or connection.
+The updated local preview scored 100 in all four categories on both pages. The final standard live measurements were:
 
-Performance changes: self-hosted WOFF2 fonts with preload and swap; no third-party runtime font requests; lossless WebP display copies of the complex tote/sticker vectors; original SVG masters retained; reserved image dimensions and lazy loading for lower-page images.
+| Page / profile | Performance | Accessibility | Best practices | SEO |
+| --- | ---: | ---: | ---: | ---: |
+| Project planner / mobile | 98 | 100 | 100 | 100 |
+| Project planner / desktop | 100 | 100 | 100 | 100 |
+| Design guide / mobile | 100 | 100 | 100 | 100 |
+| Design guide / desktop | 100 | 100 | 100 | 100 |
+
+An earlier post-change standard mobile run on the planner also reached 100. Additional runs with the newer agentic-browsing category enabled returned performance scores of 95, 96, and 99 on the desktop planner, and 96 on both mobile pages; the other categories remained 100. These are different test profiles and are retained in the raw reports, rather than selecting only the best run. Scores are lab measurements, not a guarantee for every device or connection. No checks were disabled to obtain a higher score.
+
+The design-guide HTML, CSS, and assets were unchanged after its standard live measurements. The final planner measurement includes its additional desktop hero-image preload. Full reports are saved in the handoff folder's `08 Website Audit`, outside the public website source.
+
+Performance changes: self-hosted WOFF2 fonts with preload and swap; no third-party runtime font requests; lossless WebP display copies of the complex tote/sticker vectors; original SVG masters retained; prioritized desktop hero artwork; reserved image dimensions and lazy loading for lower-page images.
 
 ## Accessibility
 
@@ -32,6 +43,8 @@ Manual browser checks passed: skip-link focus, radio arrow keys, prompt generati
 
 Both pages have unique titles/descriptions, absolute canonical URLs, indexable robots metadata, Open Graph and Twitter card fields, an actual share image with dimensions/description, theme color, language, and existing browser/touch icons. The sitemap lists the two canonical HTML pages. There are no invented ratings, reviews, author credentials, or official school-site claims.
 
+The local checker passed 91 internal link/asset references, metadata, labels and ARIA references, JSON-LD/visible-FAQ consistency, the sitemap, text references, and font-license presence. All 33 checked live URLs returned successfully and matched the local files, including downloads and fonts.
+
 The repository is a GitHub Pages project under `/portola-student-print-studio/`. Crawler rules are read only from the host-root `https://aether-creative-studio.github.io/robots.txt`, which returned 404 during this review. That permits crawling by default. The project's own `robots.txt` is a template for future domain-root hosting; it cannot control this host. GitHub Pages also controls HTTP cache/security headers. The audit does not change another repository or hosting configuration.
 
 If you manage Search Console for this URL, submit the project's `sitemap.xml` there. Search indexing and eligibility cannot be confirmed from a Lighthouse score alone.
@@ -42,6 +55,8 @@ If you manage Search Console for this URL, submit the project's `sitemap.xml` th
 - `llms.txt` provides an overview and links to relevant text, assets, and instructions under the project path.
 - `index.md` and `design-system.md` provide clean text versions; HTML advertises them with alternate links and points to `llms.txt` with a describedby link.
 - All explain that the form works locally, uses filenames only, and calls no AI service. Printer settings remain provisional.
+
+The live JSON-LD passed the Schema.org validator on both pages with **0 errors and 0 warnings**. The newer Lighthouse agentic-browsing category scored 100 for its applicable accessibility-tree and layout-stability checks. WebMCP and ARD checks were not applicable; no such integration was added. Its llms.txt audit looks only at the host root, so it marked that check not applicable on this project URL. The actual project-path llms.txt was checked directly, linked from both HTML pages, and verified live with the other resources.
 
 `llms.txt` is an optional convention for agents that support it. Google Search does not use it to improve rankings or AI-search visibility. Keep these references accurate rather than adding keywords or unsupported claims.
 
