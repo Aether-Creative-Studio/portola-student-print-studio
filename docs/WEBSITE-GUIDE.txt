@@ -51,7 +51,7 @@ custom-domain setup only after the site URL works.
 
 STATUS
 The site is published at:
-https://john-l-hansen.github.io/portola-student-print-studio/
+https://aether-creative-studio.github.io/portola-student-print-studio/
 GitHub Pages deploys the main branch from the repository root. Future pushes
 to main update the site. Verify the live pages and downloads after deployment.
 These instructions were checked against official host documentation on
