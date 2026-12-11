@@ -25,6 +25,7 @@ The form creates a prompt locally. It uses artwork filenames only; attach the ac
 - `portola-tokens.css` and `portola-tokens.json` — shared design tokens.
 - `styles.css` and `studio.js` — responsive styling and prompt behavior.
 - `assets/` — approved artwork and banner previews.
+- `favicon.svg`, `favicon.ico`, `favicon-32x32.png`, and `apple-touch-icon.png` — browser and bookmark icons made from the club shield.
 - `downloads/` — skill kit, artwork, banner PDFs, and design guide.
 - `docs/` — website and agent handoff instructions.
 
